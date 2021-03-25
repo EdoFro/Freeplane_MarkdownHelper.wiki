@@ -1,14 +1,10 @@
-## You are here:
+ / [Home](Home) / [caso2](caso2)
 
- / [Home](Home) / [caso2](caso2) / [subcaso3](subcaso3)
-
-
-
-## Pages in this section:
-
-* [subcaso3](subcaso3)
+-----
 
 
+
+ 
 
 Blablabla blablabla blablabla bla bla. Blabla blablabla blablabla blabla blablabla. Blabla bla. Blabla blabla blabla bla blabla blablabla bla blablabla. Blablabla blablablabla blabla bla blabla blabla bla.
 

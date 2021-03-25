@@ -1,16 +1,10 @@
  / [Home](Home)
 
------
-
-
-
 **Pages in this section**
 
 * [subcaso](subcaso)
 
 -----
-
-
 
 Bla blabla blabla bla bla bla blabla. Blabla blablabla blabla blabla blablabla bla.
 

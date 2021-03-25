@@ -3,14 +3,12 @@
 **Pages in this section**
 
 * [caso](caso)
-    * [subcaso](subcaso)
+  * [subcaso](subcaso)
 * [caso2](caso2)
-    * [subcaso2](subcaso2)
-    * [subcaso3](subcaso3)
+  * [subcaso2](subcaso2)
+  * [subcaso3](subcaso3)
 
 -----
-
-
 
 Bla blablabla blabla bla bla bla blabla bla bla blablabla blabla.
 

@@ -1,11 +1,10 @@
 ### Pages
 
 * [Home](Home)
-* [Otra-página](Otra-página)
+* [Guide](Guide)
 
 
 ### Principales
 
-* [Home](Home)
-
+pages list
 

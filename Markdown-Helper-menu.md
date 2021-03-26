@@ -1,9 +1,4 @@
- / [Home](Home)
-
-**Pages in this section**
-
-* [subcaso2](subcaso2)
-* [subcaso3](subcaso3)
+ / [Guide](Guide)
 
 -----
 

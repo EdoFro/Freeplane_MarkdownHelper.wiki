@@ -8,15 +8,19 @@
 
 -----
 
-introduction
+## The Markdown Helper dialog
 
-imagen de párrafo
+The dialog is the central part of this Add On. It has most of the features that can help you crate a map that dinamically creates and updates a markdown document.
+
+![Dialog 1 2 3.png](../raw/v0.1.0/resources/Dialog/Dialog%201%202%203.png)
+
+Tthe dialog is composed by three different parts, each one has it special function.
 
 |Dialog part|Explanation|
 |----|----|
 |![Dialog panel 001.png](../raw/v0.1.0/resources/Dialog/Dialog%20panel%20001.png)|The upmost part of the dialog contains the icons that you can apply to the nodes tha modifies how th Markdown Helper "reads" that node and includes it in the final document.<br>More information about each icon in page [Icons-panel](Icons-panel).|
 |![Dialog panel 002.png](../raw/v0.1.0/resources/Dialog/Dialog%20panel%20002.png)|The central part of the dialog contains buttons that inserts special nodes to the map that help to transform a mindmap into a Markdown document.<br>The most important is the "Markdown document.md" button and it helps to understand how it works before using the other ones.<br>More information about each button in page [MDH-Nodes-panel](MDH-Nodes-panel).|
-|![Dialog panel 003.png](../raw/v0.1.0/resources/Dialog/Dialog%20panel%20003.png)|The downmost part of the dialog contains some extra functions.<br>More information about each button in page [Extras-panel](Extras-panel).|
+|![Dialog panel 003.png](../raw/v0.1.0/resources/Dialog/Dialog%20panel%20003.png)|The downmost part of the dialog contains some extra functions<br> explained in the [Extras-panel](Extras-panel) page.|
 
 
 

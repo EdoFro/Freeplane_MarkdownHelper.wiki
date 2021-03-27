@@ -12,9 +12,9 @@
 
 The dialog is the central part of this Add On. It has most of the features that can help you crate a map that dinamically creates and updates a markdown document.
 
-![Dialog 1 2 3.png](../raw/v0.1.0/resources/Dialog/Dialog%201%202%203.png)
+The dialog is composed by three different parts, each one has it special function.
 
-Tthe dialog is composed by three different parts, each one has it special function.
+![Dialog 1 2 3.png](../raw/v0.1.0/resources/Dialog/Dialog%201%202%203.png)
 
 |Dialog part|Explanation|
 |----|----|

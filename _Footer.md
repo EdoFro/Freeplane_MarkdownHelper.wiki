@@ -1,6 +1,6 @@
 Logo
 
-# párrafo con información relevante
+párrafo con información relevante
 
 copyright edo
 

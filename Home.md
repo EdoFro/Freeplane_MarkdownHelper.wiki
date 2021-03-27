@@ -1,20 +1,24 @@
- 
+# home
 
-**Pages in this section**
+## 1. Introducción
 
-* [caso](caso)
-  * [subcaso](subcaso)
-* [caso2](caso2)
-  * [subcaso2](subcaso2)
-  * [subcaso3](subcaso3)
+freeplane
 
------
+addOns
 
-Bla blablabla blabla bla bla bla blabla bla bla blablabla blabla.
+Markdown
 
-Bla blabla blabla blablabla blabla. Blabla blablabla bla. Bla blablabla bla. Blablabla blablabla.
+## 2. idea general
 
-Bla blabla blablabla. Bla blabla blablablabla blablablabla bla blabla blablabla. Bla blabla blablabla blabla bla blablabla blablablabla. Blabla blabla blabla bla blablabla blabla. Blabla blabla blablabla blabla.
+objetivo
 
-Blabla blablabla. Blablabla bla bla blabla blablablabla. Blablabla blabla blablabla blabla blabla blabla. Blablablabla bla blablabla blabla blabla blablabla.
+cuando usarlo
+
+screenshots
+
+# Markdown document.md
+
+idea general
+
+lógica de funcionamiento
 

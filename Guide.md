@@ -7,7 +7,6 @@
   * [Icons-panel](Icons-panel)
   * [MDH-Nodes-panel](MDH-Nodes-panel)
   * [Extras-panel](Extras-panel)
-            * [Icons-panel](Icons-panel)
 
 -----
 

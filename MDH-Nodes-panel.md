@@ -29,3 +29,7 @@ In this table you can see the list with all the nodes and their descriptions:
 |horizontal line|it just insert an horizental line||example|
 |comment|It presents all its childs as commented paragraphs||example|
 
+-----
+
+*prev:* [Icons-panel](Icons-panel)  -o-  *next:* [Extras-panel](Extras-panel)
+

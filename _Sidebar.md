@@ -1,14 +1,34 @@
-### Pages in this wiki:
+### Pages in this wiki
 
 * [Home](Home)
 * [Guide](Guide)
-  * [Markdown-Helper-menu](Markdown-Helper-menu)
+  * [Markdown-Helper-Menu](Markdown-Helper-Menu)
   * [Markdown-Helper-Dialog](Markdown-Helper-Dialog)
     * [Icons-panel](Icons-panel)
     * [MDH-Nodes-panel](MDH-Nodes-panel)
     * [Extras-panel](Extras-panel)
+* [Tutorial-Examples](Tutorial-Examples)
+  * [Markdown-in-Freeplane](Markdown-in-Freeplane)
+  * [about-Freeplane-formulas](about-Freeplane-formulas)
+  * [Markdown-document](Markdown-document)
+    * [Markdown-document-modifiers-examples](Markdown-document-modifiers-examples)
+  * [MDH-nodes](MDH-nodes)
+    * [ToC-example](ToC-example)
+    * [Web-Link-example](Web-Link-example)
+    * [Web-Image-example](Web-Image-example)
+    * [Link-To-Local-File-example](Link-To-Local-File-example)
+    * [Local-Image-example](Local-Image-example)
+    * [List-example](List-example)
+    * [Plain-Task-List-example](Plain-Task-List-example)
+    * [Nested-Task-List-example](Nested-Task-List-example)
+    * [Table-example](Table-example)
+    * [Code-Block-example](Code-Block-example)
+    * [Text-Block-example](Text-Block-example)
+    * [Comment-example](Comment-example)
+  * [Extras](Extras)
+* [About](About)
 
-### Other useful links:
+### Other useful links
 
 * Freeplane
    * [Freeplane's homepage](https://www.freeplane.org/wiki/index.php/Home)

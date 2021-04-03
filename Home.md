@@ -1,24 +1,42 @@
-# home
+ 
 
-## 1. Introducción
+-----
 
-freeplane
+# idea general
 
-addOns
+## 1. objetivo
 
-Markdown
+Work in progress ...
 
-## 2. idea general
+## 2. cuando usarlo
 
-objetivo
+Work in progress ...
 
-cuando usarlo
+# Introducción
 
-screenshots
+## 1. freeplane
+
+Work in progress ...
+
+## 2. addOns
+
+Work in progress ...
+
+## 3. Markdown
+
+Work in progress ...
+
+# screenshots
+
+Work in progress ...
 
 # Markdown document.md
 
-idea general
+clon de párrafo introductorio
 
-lógica de funcionamiento
+link a página
+
+-----
+
+<<< - - [Guide >>>](Guide)
 

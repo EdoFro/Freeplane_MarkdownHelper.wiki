@@ -1,4 +1,4 @@
- / [Tutorial Examples](Tutorial-Examples) / [MDH nodes](MDH-nodes) / Link To Local File example 
+ / [Tutorial Examples](Tutorial-Examples) / [MDH nodes](MDH-nodes) / Link To Local File example
 
 -----
 
@@ -15,6 +15,8 @@ Translates a link to a local file from its child node into the markdown document
 -----
 
 ![MDHnodes-LinkToFile.gif](../raw/v0.1.0/resources/Examples/MDHnodes-LinkToFile.gif)
+
+The resulting document can be seen here: [MD-ex01_03.md](../raw/v0.1.0/tests%20-%20examples/MD-ex01_03.md)
 
 -----
 

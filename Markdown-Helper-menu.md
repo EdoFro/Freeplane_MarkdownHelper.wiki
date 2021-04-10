@@ -1,22 +1,29 @@
- / [Guide](Guide) / Markdown Helper Menu 
+ / [Home](Home) / Markdown Helper Menu
 
 -----
 
-Bla blabla blabla blablabla blablabla blabla blablablabla blabla. Blabla bla blabla blablabla blabla bla blablabla bla. Blablabla blabla blabla. Bla blabla bla blabla blabla blablabla blabla blablablabla.
+[<<< Installing and first steps](Installing-and-first-steps) - [Markdown Helper Dialog >>>](Markdown-Helper-Dialog)
 
-Blablabla blabla blabla blabla blablabla bla. Blablabla blabla blabla. Blablablabla blabla blabla blablabla. Blabla blabla bla blablabla blabla blablabla bla bla.
+ 
 
-Blablabla blablablabla blabla bla. Blablabla blabla blablabla bla blablabla bla blablablabla. Blabla blabla blablablabla bla blablabla bla.
+# The menu
 
-# tabla con comandos
+![Menu01.png](resources/Menu/Menu01.png)
 
-Work in progress ...
+# Menu commands
 
-# ejemplos
+|command|explanation|
+|----|----|
+|linked image as Markdown details|If the selected node has a link to an Image, It adds a formula in the **details** to show the image as markdown content type|
+|linked image as Markdown note|If the selected node has a link to an Image, It adds a formula in the **note** to show the image as markdown content type|
+|show Markdown Helper Dialog|It shows the [Markdown Helper Dialog](Markdown-Helper-Dialog).|
+|rebuild Dialog|It's the same as the previous one, but rebuilds the buttons and actions of the Dialog.<br>I use it to update the dialog every time I make a change in the scripts.|
 
-Work in progress ...
+# Example
+
+![Menu02.gif](resources/Menu/Menu02.gif)
 
 -----
 
-[<<< Guide](Guide) - [Markdown Helper Dialog >>>](Markdown-Helper-Dialog)
+[<<< Installing and first steps](Installing-and-first-steps) - [Markdown Helper Dialog >>>](Markdown-Helper-Dialog)
 

@@ -1,4 +1,4 @@
- / [Tutorial Examples](Tutorial-Examples) / [MDH nodes](MDH-nodes) / Plain Task List example 
+ / [Tutorial Examples](Tutorial-Examples) / [MDH nodes](MDH-nodes) / Plain Task List example
 
 -----
 
@@ -23,6 +23,8 @@ It translates a mindmap branch structure into a markdown plain task list structu
 -----
 
 ![MDHnodes-plainTasks.gif](../raw/v0.1.0/resources/Examples/MDHnodes-plainTasks.gif)
+
+The resulting document can be seen here: [MD-ex01_03.md](../raw/v0.1.0/tests%20-%20examples/MD-ex01_03.md)
 
 -----
 

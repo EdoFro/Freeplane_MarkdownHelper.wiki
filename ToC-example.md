@@ -1,4 +1,4 @@
- / [Tutorial Examples](Tutorial-Examples) / [MDH nodes](MDH-nodes) / ToC example 
+ / [Tutorial Examples](Tutorial-Examples) / [MDH nodes](MDH-nodes) / ToC example
 
 -----
 
@@ -23,6 +23,8 @@ Creates an automatic Table of Contents of the document
 -----
 
 ![MDHnodes-TOC.gif](../raw/v0.1.0/resources/Examples/MDHnodes-TOC.gif)
+
+The resulting document can be seen here: [MD-ex01_03.md](../raw/v0.1.0/tests%20-%20examples/MD-ex01_03.md)
 
 -----
 

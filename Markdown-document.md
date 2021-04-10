@@ -1,10 +1,10 @@
- / [Tutorial Examples](Tutorial-Examples) / Markdown document 
-
-**Pages in this section**
-
-* [Markdown document modifiers examples](Markdown-document-modifiers-examples)
+ / [Tutorial Examples](Tutorial-Examples) / Markdown document
 
 -----
+
+[<<< Tutorial Examples](Tutorial-Examples) - [Markdown document modifiers examples >>>](Markdown-document-modifiers-examples)
+
+* [Markdown document modifiers examples](Markdown-document-modifiers-examples)
 
 # Table of contents
 
@@ -28,9 +28,9 @@
 
 # Foreground
 
-Before trying to understand this AddOn, it is good to know how the Markdown notation works and how you can use it in Freeplane. I recomend you to have a look at the [Markdown in Freeplane](Markdown-in-Freeplane) page first.
+Before trying to understand this AddOn, it is good to know how the Markdown notation works and how you can use it in Freeplane. I recomend you to have a look at the <br>----<br>--- No wiki page found!! ---<br>---- page first.
 
-It is also good to have a little knowledge [about Freeplane formulas](about-Freeplane-formulas), what they are, how they work and when they get updated. Just to know that they exist and that this addon relies on them.
+It is also good to have a little knowledge <br>----<br>--- No wiki page found!! ---<br>----, what they are, how they work and when they get updated. Just to know that they exist and that this addon relies on them.
 
 # The "Makdown document.md" node
 
@@ -73,7 +73,7 @@ Here is animated for better understanding:
 
 ## 4. Modifiers
 
-Modifiers are icons or attributes that change the logic the Markdown Document node uses to by the markdown document in the node's note.
+Modifiers are icons or attributes that change the logic the Markdown Document node uses to build the markdown document in the node's note.
 
 ### 4.1. Icons
 
@@ -83,7 +83,7 @@ Following icons can be used in the nodes of the branch to indicate to the Markdo
 |----|----|
 |![FP Icon 004.png](../raw/v0.1.0/resources/icons/FP%20Icon%20004.png)|This 'leaf' icon indicates that the node must be treaten as a leaf node by the Markdown Document node. That means that its children won't be considered: they are invisible for the logic when building the markdown document.<br>This way you can add extra information in any branch that is useful to you but won't be shown in the document.<br>You can have a node that use a formula to get some result from its descendants and show only this result, but have the posibility to have the information you used to get this result right there and modify it if needed. The Freeplane mindmapping way.|
 |![FP Icon 005.png](../raw/v0.1.0/resources/icons/FP%20Icon%20005.png)|The 'no entry' icon indicates that the node and all its desendants must be totally ignored by the Markdown Document node. They are invisible when building the markdown document.<br>This way you can add extra information that you don't need to be shown in the document.|
-|![FP Icon 006.png](../raw/v0.1.0/resources/icons/FP%20Icon%20006.png)|The 'see-no-evil monkey' icon indicates that the content of the node must be ignored by the Markdown Document node, but only this node, not its descendts. They stay visible for the Markdown Document node when building the markdown document.<br>This may help when you want to create some groups in the nodes tree, but you don't want that this affects the document structure.|
+|![FP Icon 006.png](../raw/v0.1.0/resources/icons/FP%20Icon%20006.png)|The 'see-no-evil monkey' icon indicates that the content of the node must be ignored by the Markdown Document node, but only this node, not its descendants. They stay visible for the Markdown Document node when building the markdown document.<br>This may help when you want to create some groups in the nodes tree, but you don't want that this affects the document structure.|
 
 ### 4.2. Attributes
 
@@ -104,5 +104,5 @@ It is good to know that if you have a markdown document inside another one, the 
 
 -----
 
-[<<< about Freeplane formulas](about-Freeplane-formulas) - [Markdown document modifiers examples >>>](Markdown-document-modifiers-examples)
+[<<< Tutorial Examples](Tutorial-Examples) - [Markdown document modifiers examples >>>](Markdown-document-modifiers-examples)
 

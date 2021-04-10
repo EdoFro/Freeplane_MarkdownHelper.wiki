@@ -2,41 +2,37 @@
 
 -----
 
-# idea general
+<<< - - [Screenshots >>>](Screenshots)
 
-## 1. objetivo
+# Markdown Helper Add On for Freeplane
 
-Work in progress ...
+Welcome to the **alpha** version of the **Markdown Helper AddOn** for **Freeplane**.
 
-## 2. cuando usarlo
+This Add On is a tool to create markdown documents in a Freeplane mindmapping way.
 
-Work in progress ...
+# How it works
 
-# Introducción
+The general idea of this AddOn is to insert **special nodes** in your map that help to translate the information in a mindmap into a Markdown document.
 
-## 1. freeplane
+Here you can see an example where a paragraph is combined with nodes with links to images and webpages into a Markdown formatted text.
 
-Work in progress ...
+You obtain a good looking document retaining the flexibility that offers Freeplane and Mindmapping to easy reorder and insert new ideas.
 
-## 2. addOns
-
-Work in progress ...
-
-## 3. Markdown
-
-Work in progress ...
-
-# screenshots
-
-Work in progress ...
-
-# Markdown document.md
-
-clon de párrafo introductorio
-
-link a página
+![textBlock  01.png](resources/Examples/textBlock%20%2001.png)
 
 -----
 
-<<< - - [Guide >>>](Guide)
+Pages in this section:
+
+* [Screenshots](Screenshots)
+* [Installing and first steps](Installing-and-first-steps)
+* [Markdown Helper Menu](Markdown-Helper-Menu)
+* [Markdown Helper Dialog](Markdown-Helper-Dialog)
+  * [Icons panel](Icons-panel)
+  * [MDH Nodes panel](MDH-Nodes-panel)
+  * [Extras panel](Extras-panel)
+
+-----
+
+<<< - - [Screenshots >>>](Screenshots)
 

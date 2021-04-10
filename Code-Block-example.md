@@ -1,4 +1,4 @@
- / [Tutorial Examples](Tutorial-Examples) / [MDH nodes](MDH-nodes) / Code Block example 
+ / [Tutorial Examples](Tutorial-Examples) / [MDH nodes](MDH-nodes) / Code Block example
 
 -----
 
@@ -42,6 +42,8 @@ Code: \*\*'[node's text]'\*\*
 -----
 
 ![MDHnodes-CodeBlock.gif](../raw/v0.1.0/resources/Examples/MDHnodes-CodeBlock.gif)
+
+The resulting document can be seen here: [MD-ex01_03.md](../raw/v0.1.0/tests%20-%20examples/MD-ex01_03.md)
 
 -----
 

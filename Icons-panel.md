@@ -1,6 +1,10 @@
- / [Guide](Guide) / [Markdown Helper Dialog](Markdown-Helper-Dialog) / Icons panel 
+ / [Home](Home) / [Markdown Helper Dialog](Markdown-Helper-Dialog) / Icons panel
 
 -----
+
+[<<< Markdown Helper Dialog](Markdown-Helper-Dialog) - [MDH Nodes panel >>>](MDH-Nodes-panel)
+
+ 
 
 The upmost part of the dialog contains the icons that you can apply to the nodes.
 

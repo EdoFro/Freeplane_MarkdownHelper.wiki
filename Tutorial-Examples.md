@@ -1,5 +1,9 @@
  
 
+-----
+
+[<<< Extras panel](Extras-panel) - [Markdown document >>>](Markdown-document)
+
 In this section you can see different examples of the features of the AddOn, their logic, parameters and use cases.
 
 # About *"translating"*
@@ -28,7 +32,7 @@ It is good to have an idea on how to do markdown in Freeplane without this addon
 
 Some features of the Markdown Helper addon are very useful in some cases but are overcomplicated for other uses. It is up to you when to use them and when to go the standard markdown way. By knowing when to choose one or another your workflow will excel.
 
-More information about this in the [Markdown in Freeplane](Markdown-in-Freeplane) page.
+More information about this in the <br>----<br>--- No wiki page found!! ---<br>---- page.
 
 # Good to know
 
@@ -36,10 +40,8 @@ Please look at the **[Markdown document](Markdown-document)** explanation before
 
 ----
 
-**Pages in this section**
+Pages:
 
-* [Markdown in Freeplane](Markdown-in-Freeplane)
-* [about Freeplane formulas](about-Freeplane-formulas)
 * [Markdown document](Markdown-document)
   * [Markdown document modifiers examples](Markdown-document-modifiers-examples)
 * [MDH nodes](MDH-nodes)
@@ -48,6 +50,7 @@ Please look at the **[Markdown document](Markdown-document)** explanation before
   * [Web Image example](Web-Image-example)
   * [Link To Local File example](Link-To-Local-File-example)
   * [Local Image example](Local-Image-example)
+  * [Ways to assign a link](Ways-to-assign-a-link)
   * [List example](List-example)
   * [Plain Task List example](Plain-Task-List-example)
   * [Nested Task List example](Nested-Task-List-example)
@@ -56,10 +59,31 @@ Please look at the **[Markdown document](Markdown-document)** explanation before
   * [Text Block example](Text-Block-example)
   * [Comment example](Comment-example)
 * [Extras](Extras)
+* [URI management](URI-management)
+
+----
 
 -----
 
+[<<< Extras panel](Extras-panel) - [Markdown document >>>](Markdown-document)
+
+ / [Tutorial Examples](Tutorial-Examples) / URI management
+
 -----
 
-[<<< Extras panel](Extras-panel) - [Markdown in Freeplane >>>](Markdown-in-Freeplane)
+[<<< Extras](Extras) - - >>>
+
+ 
+
+# Work on progress
+
+-----
+
+casos especiales Local
+
+diferentes posibilidades de parametros de Link to Local FIle e ImageFile
+
+-----
+
+[<<< Extras](Extras) - - >>>
 

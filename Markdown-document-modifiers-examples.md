@@ -1,8 +1,12 @@
- / [Tutorial Examples](Tutorial-Examples) / [Markdown document](Markdown-document) / Markdown document modifiers examples 
+ / [Tutorial Examples](Tutorial-Examples) / [Markdown document](Markdown-document) / Markdown document modifiers examples
 
 -----
 
-Modifiers are icons or attributes that change the logic the Markdown Document node uses to by the markdown document in the node's note.
+[<<< Markdown document](Markdown-document) - [MDH nodes >>>](MDH-nodes)
+
+ 
+
+Modifiers are icons or attributes that change the logic the Markdown Document node uses to build the markdown document in the node's note.
 
 # Table of contents
 
@@ -12,11 +16,11 @@ Modifiers are icons or attributes that change the logic the Markdown Document no
 
    * [Icons](#Icons)
 
-      * [1. 'Leaf' icon](#1-'Leaf'-icon)
+      * [1. 'Leaf' icon](#1-Leaf-icon)
 
-      * [2. 'no entry' icon](#2-'no-entry'-icon)
+      * [2. 'no entry' icon](#2-no-entry-icon)
 
-      * [3. 'see-no-evil monkey' icon](#3-'see-no-evil-monkey'-icon)
+      * [3. 'see-no-evil monkey' icon](#3-see-no-evil-monkey-icon)
 
    * [Attributes](#Attributes)
 
@@ -73,7 +77,7 @@ This way you can add extra information that you don't need to be shown in the do
 
 ![FP Icon 006.png](../raw/v0.1.0/resources/icons/FP%20Icon%20006.png)
 
-The 'see-no-evil monkey' icon indicates that the content of the node must be ignored by the Markdown Document node, but only this node, not its descendts. They stay visible for the Markdown Document node when building the markdown document.
+The 'see-no-evil monkey' icon indicates that the content of the node must be ignored by the Markdown Document node, but only this node, not its descendants. They stay visible for the Markdown Document node when building the markdown document.
 This may help when you want to create some groups in the nodes tree, but you don't want that this affects the document structure.
 
 ![MDDoc 04.gif](../raw/v0.1.0/resources/Examples/MDDoc%2004.gif)

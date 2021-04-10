@@ -1,4 +1,8 @@
- / [Tutorial Examples](Tutorial-Examples) / MDH nodes 
+ / [Tutorial Examples](Tutorial-Examples) / MDH nodes
+
+-----
+
+[<<< Markdown document modifiers examples](Markdown-document-modifiers-examples) - [ToC example >>>](ToC-example)
 
 # Table of Contents
 
@@ -26,7 +30,7 @@
 
 All MDH nodes are nodes that translates or builds some information into the markdown writing format.
 
-They have a special defined style that includes the "leaf" icon. That means that the MArkdown Document node takes its content but ignores all descendents of this kind of nodes.
+They have a special defined style that includes the "leaf" icon. That means that the Markdown Document node takes its content but ignores all descendants of this kind of nodes.
 
 # Markdown Helper nodes
 
@@ -51,13 +55,12 @@ it just insert an horizontal line
 
 -----
 
-**Pages in this section**
-
 * [ToC example](ToC-example)
 * [Web Link example](Web-Link-example)
 * [Web Image example](Web-Image-example)
 * [Link To Local File example](Link-To-Local-File-example)
 * [Local Image example](Local-Image-example)
+* [Ways to assign a link](Ways-to-assign-a-link)
 * [List example](List-example)
 * [Plain Task List example](Plain-Task-List-example)
 * [Nested Task List example](Nested-Task-List-example)
@@ -66,7 +69,7 @@ it just insert an horizontal line
 * [Text Block example](Text-Block-example)
 * [Comment example](Comment-example)
 
------
+The resulting document can be seen here: [MD-ex01_03.md](../raw/v0.1.0/tests%20-%20examples/MD-ex01_03.md)
 
 -----
 

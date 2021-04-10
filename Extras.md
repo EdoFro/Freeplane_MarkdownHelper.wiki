@@ -47,7 +47,7 @@ If clicked again it **jumps back** to the starting node.
 
 -----
 
-![Extras-Back.gif](resources/Examples/Extras-Back.gif)
+![Extras-Back.gif](../raw/v0.1.0/resources/Examples/Extras-Back.gif)
 
 # Export as node
 
@@ -63,13 +63,13 @@ Creates a sibling node with the **note** information of the selected node but no
 
 -----
 
-![Extras-ExportToNode.gif](resources/Examples/Extras-ExportToNode.gif)
+![Extras-ExportToNode.gif](../raw/v0.1.0/resources/Examples/Extras-ExportToNode.gif)
 
 ## Example: exporting a MDH Doc
 
 -----
 
-![Extras-ExportToNode02.gif](resources/Examples/Extras-ExportToNode02.gif)
+![Extras-ExportToNode02.gif](../raw/v0.1.0/resources/Examples/Extras-ExportToNode02.gif)
 
 # Save as File
 
@@ -85,7 +85,7 @@ It saves the note in the node as a Markdown document file in the drive
 
 -----
 
-![Extras-save.gif](resources/Examples/Extras-save.gif)
+![Extras-save.gif](../raw/v0.1.0/resources/Examples/Extras-save.gif)
 
 # Define base folder path
 
@@ -114,7 +114,7 @@ It displays help information about the desired MDH node type
 
 -----
 
-![FP Icon 020.png](resources/icons/FP%20Icon%20020.png)
+![FP Icon 020.png](../raw/v0.1.0/resources/icons/FP%20Icon%20020.png)
 
 web link
 web Image

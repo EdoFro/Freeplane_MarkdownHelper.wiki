@@ -18,7 +18,7 @@ Here you can see an example where a paragraph is combined with nodes with links 
 
 You obtain a good looking document retaining the flexibility that offers Freeplane and Mindmapping to easy reorder and insert new ideas.
 
-![textBlock  01.png](resources/Examples/textBlock%20%2001.png)
+![textBlock  01.png](../raw/v0.1.0/resources/Examples/textBlock%20%2001.png)
 
 -----
 

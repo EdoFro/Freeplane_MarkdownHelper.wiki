@@ -8,23 +8,23 @@
 
 -----
 
-![Calvin02.png](resources/Examples/Calvin02.png)
+![Calvin02.png](../raw/v0.1.0/resources/Examples/Calvin02.png)
 
-![Calvin01.png](resources/Examples/Calvin01.png)
+![Calvin01.png](../raw/v0.1.0/resources/Examples/Calvin01.png)
 
 # Resulting document in VSCode
 
 -----
 
-![VSCode Calvin.png](resources/Examples/VSCode%20Calvin.png)
+![VSCode Calvin.png](../raw/v0.1.0/resources/Examples/VSCode%20Calvin.png)
 
 # resulting document in Notepad++
 
 -----
 
-![NppCalvin.png](resources/Examples/NppCalvin.png)
+![NppCalvin.png](../raw/v0.1.0/resources/Examples/NppCalvin.png)
 
-![Npp Ex.png](resources/Examples/Npp%20Ex.png)
+![Npp Ex.png](../raw/v0.1.0/resources/Examples/Npp%20Ex.png)
 
 -----
 

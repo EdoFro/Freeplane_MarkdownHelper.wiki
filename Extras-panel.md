@@ -15,7 +15,7 @@ The downmost part of the dialog contains some extra functions that enhance the A
 |![FP Icon 016.png](../raw/v0.1.0/resources/icons/FP%20Icon%20016.png)|a Markdown document node|It saves the note in the node as a Markdown document file in the drive|
 |![FP Icon 017.png](../raw/v0.1.0/resources/icons/FP%20Icon%20017.png)|a MarkdownDocument node or a node in its path to root|Adds an attribute to the selected node where the user can specify a common base folder path so it can calculate realtive paths between folders|
 |![FP Icon 019.png](../raw/v0.1.0/resources/icons/FP%20Icon%20019.png)|any MDH node|It displays help information about the desired MDH node type<br>(Not implemented yet)|
-|![FP Icon 020.png](resources/icons/FP%20Icon%20020.png)|web link<br>web Image<br>link to local file<br>local image|Adds a node that can be linked to another node that has an actual link to a file, image or webpage<br>It 'does' nothing, just helps to mantain a visible organization of the map|
+|![FP Icon 020.png](../raw/v0.1.0/resources/icons/FP%20Icon%20020.png)|web link<br>web Image<br>link to local file<br>local image|Adds a node that can be linked to another node that has an actual link to a file, image or webpage<br>It 'does' nothing, just helps to mantain a visible organization of the map|
 
 -----
 

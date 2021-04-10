@@ -8,7 +8,7 @@
 
 # The menu
 
-![Menu01.png](resources/Menu/Menu01.png)
+![Menu01.png](../raw/v0.1.0/resources/Menu/Menu01.png)
 
 # Menu commands
 
@@ -21,7 +21,7 @@
 
 # Example
 
-![Menu02.gif](resources/Menu/Menu02.gif)
+![Menu02.gif](../raw/v0.1.0/resources/Menu/Menu02.gif)
 
 -----
 

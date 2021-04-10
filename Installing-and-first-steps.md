@@ -30,7 +30,7 @@ You only need to follow these simple steps:
 
 1. Download the latest release of the addOn
 1. Open it in Freeplane
-1. A first dialog will open.<br>![Install 001.png](resources/Instalation/Install%20001.png)
+1. A first dialog will open.<br>![Install 001.png](../raw/v0.1.0/resources/Instalation/Install%20001.png)
 1. Click **Yes** and follow the instructions.
 1. Close and reopen Freeplane to complete the installation.
 
@@ -71,7 +71,7 @@ To add the custom format styles needed for the AddOn to work in your map you hav
 1. open the map you want to work with
 1. use the menu command:<br>Format / Manage styles / Copy map styles from ...
 1. the "open" dialog appears
-1. Select in "Files of type" the option "User templates"<br>![FilesOfType.png](resources/Instalation/FilesOfType.png)
+1. Select in "Files of type" the option "User templates"<br>![FilesOfType.png](../raw/v0.1.0/resources/Instalation/FilesOfType.png)
 1. Select the Markdown Helper template map in the MarkdownHelper folder and open it.
 
 Now your map have these two new formats.

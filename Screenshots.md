@@ -8,23 +8,33 @@
 
 -----
 
-![Calvin02.png](../raw/v0.1.0/resources/Examples/Calvin02.png)
+## 1. Building a textblock with links to webpages
 
-![Calvin01.png](../raw/v0.1.0/resources/Examples/Calvin01.png)
+-----
+
+![Calvin02.png](../raw/main/resources/Examples/Calvin02.png)
+
+## 2. Building a table
+
+-----
+
+![Calvin01.png](../raw/main/resources/Examples/Calvin01.png)
 
 # Resulting document in VSCode
 
 -----
 
-![VSCode Calvin.png](../raw/v0.1.0/resources/Examples/VSCode%20Calvin.png)
+![VSCode Calvin.png](../raw/main/resources/Examples/VSCode%20Calvin.png)
 
-# resulting document in Notepad++
+# Seeing the resulting document in Notepad++
 
 -----
 
-![NppCalvin.png](../raw/v0.1.0/resources/Examples/NppCalvin.png)
+![NppCalvin.png](../raw/main/resources/Examples/NppCalvin.png)
 
-![Npp Ex.png](../raw/v0.1.0/resources/Examples/Npp%20Ex.png)
+another example:
+
+![Npp Ex.png](../raw/main/resources/Examples/Npp%20Ex.png)
 
 -----
 

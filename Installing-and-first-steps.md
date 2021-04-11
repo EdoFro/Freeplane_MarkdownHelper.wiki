@@ -6,37 +6,37 @@
 
  
 
-# Table of Contents
+# 1. Table of Contents
 
 -----
 
-   * [Table of Contents](#Table-of-Contents)
+   * [1. Table of Contents](#1-Table-of-Contents)
 
-   * [Installing the AddOn](#Installing-the-AddOn)
+   * [2. Installing the AddOn](#2-Installing-the-AddOn)
 
-   * [Setting your map up](#Setting-your-map-up)
+   * [3. Setting your map up](#3-Setting-your-map-up)
 
-      * [Using the Markdown Helper Template Map](#Using-the-Markdown-Helper-Template-Map)
+      * [3.1. Using the Markdown Helper Template Map](#31-Using-the-Markdown-Helper-Template-Map)
 
-      * [Creating custom Styles manually](#Creating-custom-Styles-manually)
+      * [3.2. Creating custom Styles manually](#32-Creating-custom-Styles-manually)
 
-# Installing the AddOn
+# 2. Installing the AddOn
 
 -----
 
 Installing a new AddOn is very straight forward in Freeplane.
 
-You only need to follow these simple steps:
+You only need to follow these **simple steps**:
 
 1. Download the latest release of the addOn
 1. Open it in Freeplane
-1. A first dialog will open.<br>![Install 001.png](../raw/v0.1.0/resources/Instalation/Install%20001.png)
+1. A first dialog will open.<br>![Install 001.png](../raw/main/resources/Instalation/Install%20001.png)
 1. Click **Yes** and follow the instructions.
 1. Close and reopen Freeplane to complete the installation.
 
 More information about Add Ons and how to install them in Freeplane can be found in the oficial [Freeplane wiki: Add-ons_(install)](https://www.freeplane.org/wiki/index.php/Add-ons_(install)).
 
-# Setting your map up
+# 3. Setting your map up
 
 -----
 
@@ -56,7 +56,7 @@ To do that, you have different choises
 
 A brief explanation:
 
-## Using the Markdown Helper Template Map
+## 3.1. Using the Markdown Helper Template Map
 
 -----
 
@@ -64,17 +64,21 @@ Map templates are an excellent tool to easily format your maps the way you like 
 
 Since Freeplane v1.9.0 you have the possibilty to import formats from multiple template maps and assign template maps to be followed. This way you define any change in you base template and all your maps will follow these changes.
 
-This AddOn has its own template map that you can find in the user templates folder.
+### 3.1.1. getting the styles
 
-To add the custom format styles needed for the AddOn to work in your map you have to follow these steps
+**This AddOn has its own template map that you can find in the user templates folder.**
+
+To add the custom format styles needed for the AddOn to work in your map you have to **follow these steps**
 
 1. open the map you want to work with
 1. use the menu command:<br>Format / Manage styles / Copy map styles from ...
 1. the "open" dialog appears
-1. Select in "Files of type" the option "User templates"<br>![FilesOfType.png](../raw/v0.1.0/resources/Instalation/FilesOfType.png)
+1. Select in "Files of type" the option "User templates"<br>![FilesOfType.png](../raw/main/resources/Instalation/FilesOfType.png)
 1. Select the Markdown Helper template map in the MarkdownHelper folder and open it.
 
-Now your map have these two new formats.
+Now your map have these two new formats adn your ready to go!
+
+### 3.1.2. some additional information:
 
 Your map took also the standard formats from the template. If you don't like them you can copy the formats from your own template and the styles will change again, but the custom Styles needed for this AddOn will remain.
 
@@ -84,7 +88,7 @@ I also recomend you to make a copy of the Markdown Helper template map and modif
 
 Do not use the original template map to customize the styles, because every time the AddOn get updated your customization will beet lost. Not a big deal, but certainly anoying.
 
-## Creating custom Styles manually
+## 3.2. Creating custom Styles manually
 
 -----
 
@@ -92,9 +96,9 @@ The other way is to create the two styles manually.
 
 This may be a better option if you have already created a lot of custom styles or customized the standard styles in the map and you don't have a copy of these styles in a template.
 
-First, I recomend you to create a template and learn how to use them. They are very useful. But in the meantime you can do this:
+I recomend you to create a template and learn how to use them. They are very useful. But in the meantime you can do this:
 
-### Option A: Create style from selection
+### 3.2.1. Option A: Create style from selection
 
 This is the simpliest way to crate a new style:
 
@@ -111,7 +115,7 @@ This is the simpliest way to crate a new style:
 
 (*) The names must be written the same as shown here, including upper and lower cases.
 
-### Option B: Edit Styles...
+### 3.2.2. Option B: Edit Styles...
 
 You can create the styles (or modify them) in the "Edit Styles ..." map
 

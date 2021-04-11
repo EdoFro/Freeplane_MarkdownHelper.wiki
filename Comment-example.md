@@ -14,9 +14,9 @@ It presents all its childs as commented paragraphs
 
 -----
 
-![MDHnodes-comment.gif](../raw/v0.1.0/resources/Examples/MDHnodes-comment.gif)
+![MDHnodes-comment.gif](../raw/main/resources/Examples/MDHnodes-comment.gif)
 
-The resulting document can be seen here: [MD-ex01_03.md](../raw/v0.1.0/tests%20-%20examples/MD-ex01_03.md)
+The resulting document can be seen here: [MD-ex01_03.md](../raw/main/tests%20-%20examples/MD-ex01_03.md)
 
 -----
 

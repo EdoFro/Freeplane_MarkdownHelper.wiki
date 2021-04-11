@@ -26,7 +26,7 @@
 
 |||
 |----|----|
-|![Dialog panel 002.png](../raw/v0.1.0/resources/Dialog/Dialog%20panel%20002.png)|The central part of the dialog contains buttons that inserts special nodes to the map that help to transform a mindmap into a Markdown document.<br>The most important is the "Markdown document.md" button and it helps to understand how it works before using the other ones.<br>More information about each button in page [MDH-Nodes-panel](MDH-Nodes-panel).|
+|![Dialog panel 002.png](../raw/main/resources/Dialog/Dialog%20panel%20002.png)|The central part of the dialog contains buttons that inserts special nodes to the map that help to transform a mindmap into a Markdown document.<br>The most important is the "Markdown document.md" button and it helps to understand how it works before using the other ones.<br>More information about each button in page [MDH-Nodes-panel](MDH-Nodes-panel).|
 
 All MDH nodes are nodes that translates or builds some information into the markdown writing format.
 
@@ -69,7 +69,7 @@ it just insert an horizontal line
 * [Text Block example](Text-Block-example)
 * [Comment example](Comment-example)
 
-The resulting document can be seen here: [MD-ex01_03.md](../raw/v0.1.0/tests%20-%20examples/MD-ex01_03.md)
+The resulting document can be seen here: [MD-ex01_03.md](../raw/main/tests%20-%20examples/MD-ex01_03.md)
 
 -----
 

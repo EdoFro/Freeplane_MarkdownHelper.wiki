@@ -32,13 +32,13 @@ In the previous pages we could see the standard way to assign a link, but there 
 
 -----
 
-![WaysToAssignLink.png](../raw/v0.1.0/resources/Examples/WaysToAssignLink.png)
+![WaysToAssignLink.png](../raw/main/resources/Examples/WaysToAssignLink.png)
 
 ## 2. Animation: Assigning the same image in every possible way
 
 -----
 
-![Links-HowTo.gif](../raw/v0.1.0/resources/Examples/Links-HowTo.gif)
+![Links-HowTo.gif](../raw/main/resources/Examples/Links-HowTo.gif)
 
 # Using the 'to be linked' nodes
 
@@ -56,7 +56,7 @@ Please look at the following animation for better understanding.
 
 -----
 
-![Links-toBeLinkedNode.gif](../raw/v0.1.0/resources/Examples/Links-toBeLinkedNode.gif)
+![Links-toBeLinkedNode.gif](../raw/main/resources/Examples/Links-toBeLinkedNode.gif)
 
 -----
 

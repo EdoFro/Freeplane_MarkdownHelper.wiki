@@ -22,9 +22,9 @@ It takes a node that has a link to a web page and formats it to presents its tex
 
 |Steps|Image|
 |----|:----:|
-|1. Having a **node with a link** to a webpage|![web link 001.png](../raw/v0.1.0/resources/Examples/web%20link%20001.png)|
-|2. The **MDH '*web link*' node** translates it.<br>Here we can see the result in the note of the node **in text format**|![web link 002.png](../raw/v0.1.0/resources/Examples/web%20link%20002.png)|
-|3. This image shows the same as the one above it, but now we can see the result **markdown interpreted**|![web link 003.png](../raw/v0.1.0/resources/Examples/web%20link%20003.png)|
+|1. Having a **node with a link** to a webpage|![web link 001.png](../raw/main/resources/Examples/web%20link%20001.png)|
+|2. The **MDH '*web link*' node** translates it.<br>Here we can see the result in the note of the node **in text format**|![web link 002.png](../raw/main/resources/Examples/web%20link%20002.png)|
+|3. This image shows the same as the one above it, but now we can see the result **markdown interpreted**|![web link 003.png](../raw/main/resources/Examples/web%20link%20003.png)|
 
 # Markdown in freeplane
 
@@ -40,7 +40,7 @@ Please look at the **[Markdown document](Markdown-document)** explanation before
 
 ----
 
-Pages:
+Pages in this section:
 
 * [Markdown document](Markdown-document)
   * [Markdown document modifiers examples](Markdown-document-modifiers-examples)
@@ -66,24 +66,4 @@ Pages:
 -----
 
 [<<< Extras panel](Extras-panel) - [Markdown document >>>](Markdown-document)
-
- / [Tutorial Examples](Tutorial-Examples) / URI management
-
------
-
-[<<< Extras](Extras) - - >>>
-
- 
-
-# Work on progress
-
------
-
-casos especiales Local
-
-diferentes posibilidades de parametros de Link to Local FIle e ImageFile
-
------
-
-[<<< Extras](Extras) - - >>>
 

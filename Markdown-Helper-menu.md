@@ -8,7 +8,9 @@
 
 # The menu
 
-![Menu01.png](../raw/v0.1.0/resources/Menu/Menu01.png)
+You can find the commands in **Edo Tools / Markdown Helper** menu:
+
+![Menu01.png](../raw/main/resources/Menu/Menu01.png)
 
 # Menu commands
 
@@ -19,9 +21,9 @@
 |show Markdown Helper Dialog|It shows the [Markdown Helper Dialog](Markdown-Helper-Dialog).|
 |rebuild Dialog|It's the same as the previous one, but rebuilds the buttons and actions of the Dialog.<br>I use it to update the dialog every time I make a change in the scripts.|
 
-# Example
+# Example: showing linked image as Markdown
 
-![Menu02.gif](../raw/v0.1.0/resources/Menu/Menu02.gif)
+![Menu02.gif](../raw/main/resources/Menu/Menu02.gif)
 
 -----
 

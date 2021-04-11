@@ -38,7 +38,7 @@
 
 -----
 
-![FP Icon 015.png](../raw/v0.1.0/resources/icons/FP%20Icon%20015.png)
+![FP Icon 015.png](../raw/main/resources/icons/FP%20Icon%20015.png)
 
 **Jumps** to the **Markdown document.md** node.
 If clicked again it **jumps back** to the starting node.
@@ -47,13 +47,13 @@ If clicked again it **jumps back** to the starting node.
 
 -----
 
-![Extras-Back.gif](../raw/v0.1.0/resources/Examples/Extras-Back.gif)
+![Extras-Back.gif](../raw/main/resources/Examples/Extras-Back.gif)
 
 # Export as node
 
 -----
 
-![FP Icon 018.png](../raw/v0.1.0/resources/icons/FP%20Icon%20018.png)
+![FP Icon 018.png](../raw/main/resources/icons/FP%20Icon%20018.png)
 
 any MDH node
 
@@ -63,19 +63,19 @@ Creates a sibling node with the **note** information of the selected node but no
 
 -----
 
-![Extras-ExportToNode.gif](../raw/v0.1.0/resources/Examples/Extras-ExportToNode.gif)
+![Extras-ExportToNode.gif](../raw/main/resources/Examples/Extras-ExportToNode.gif)
 
 ## Example: exporting a MDH Doc
 
 -----
 
-![Extras-ExportToNode02.gif](../raw/v0.1.0/resources/Examples/Extras-ExportToNode02.gif)
+![Extras-ExportToNode02.gif](../raw/main/resources/Examples/Extras-ExportToNode02.gif)
 
 # Save as File
 
 -----
 
-![FP Icon 016.png](../raw/v0.1.0/resources/icons/FP%20Icon%20016.png)
+![FP Icon 016.png](../raw/main/resources/icons/FP%20Icon%20016.png)
 
 a Markdown document node
 
@@ -85,13 +85,13 @@ It saves the note in the node as a Markdown document file in the drive
 
 -----
 
-![Extras-save.gif](../raw/v0.1.0/resources/Examples/Extras-save.gif)
+![Extras-save.gif](../raw/main/resources/Examples/Extras-save.gif)
 
 # Define base folder path
 
 -----
 
-![FP Icon 017.png](../raw/v0.1.0/resources/icons/FP%20Icon%20017.png)
+![FP Icon 017.png](../raw/main/resources/icons/FP%20Icon%20017.png)
 
 a MarkdownDocument node or a node in its path to root
 
@@ -103,7 +103,7 @@ Example
 
 -----
 
-![FP Icon 019.png](../raw/v0.1.0/resources/icons/FP%20Icon%20019.png)
+![FP Icon 019.png](../raw/main/resources/icons/FP%20Icon%20019.png)
 
 any MDH node
 
@@ -114,7 +114,7 @@ It displays help information about the desired MDH node type
 
 -----
 
-![FP Icon 020.png](../raw/v0.1.0/resources/icons/FP%20Icon%20020.png)
+![FP Icon 020.png](../raw/main/resources/icons/FP%20Icon%20020.png)
 
 web link
 web Image
@@ -132,7 +132,7 @@ Please look at the following animation for better understanding.
 
 -----
 
-![Links-toBeLinkedNode.gif](../raw/v0.1.0/resources/Examples/Links-toBeLinkedNode.gif)
+![Links-toBeLinkedNode.gif](../raw/main/resources/Examples/Links-toBeLinkedNode.gif)
 
 -----
 

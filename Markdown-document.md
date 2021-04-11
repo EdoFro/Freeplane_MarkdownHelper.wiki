@@ -12,7 +12,7 @@
 
    * [Foreground](#Foreground)
 
-   * [The "Makdown document.md" node](#The-"Makdown-documentmd"-node)
+   * [The "Markdown document.md" node](#The-"Markdown-documentmd"-node)
 
       * [1. Definition](#1-Definition)
 
@@ -32,7 +32,7 @@ Before trying to understand this AddOn, it is good to know how the Markdown nota
 
 It is also good to have a little knowledge <br>----<br>--- No wiki page found!! ---<br>----, what they are, how they work and when they get updated. Just to know that they exist and that this addon relies on them.
 
-# The "Makdown document.md" node
+# The "Markdown document.md" node
 
 ## 1. Definition
 
@@ -42,7 +42,7 @@ The node has a formula in its note. This formula, every time it's recalculated, 
 
 Here you can see a simple example of this kind of nodes with descendants and how the builded document in its note looks like:
 
-![markdownDocument example 001.png](../raw/v0.1.0/resources/Examples/markdownDocument%20example%20001.png)
+![markdownDocument example 001.png](../raw/main/resources/Examples/markdownDocument%20example%20001.png)
 
 ## 2. Basic logic
 
@@ -56,7 +56,7 @@ Here you can see a simple example of this kind of nodes with descendants and how
 
 ## 3. Basic logic example
 
-![markdownDocument example 002.png](../raw/v0.1.0/resources/Examples/markdownDocument%20example%20002.png)
+![markdownDocument example 002.png](../raw/main/resources/Examples/markdownDocument%20example%20002.png)
 
 in this image you can see that:
 
@@ -69,7 +69,7 @@ in this image you can see that:
 
 Here is animated for better understanding:
 
-![MDdoc 01.gif](../raw/v0.1.0/resources/Examples/MDdoc%2001.gif)
+![MDdoc 01.gif](../raw/main/resources/Examples/MDdoc%2001.gif)
 
 ## 4. Modifiers
 
@@ -81,15 +81,15 @@ Following icons can be used in the nodes of the branch to indicate to the Markdo
 
 |Modifier|Explanation|
 |----|----|
-|![FP Icon 004.png](../raw/v0.1.0/resources/icons/FP%20Icon%20004.png)|This 'leaf' icon indicates that the node must be treaten as a leaf node by the Markdown Document node. That means that its children won't be considered: they are invisible for the logic when building the markdown document.<br>This way you can add extra information in any branch that is useful to you but won't be shown in the document.<br>You can have a node that use a formula to get some result from its descendants and show only this result, but have the posibility to have the information you used to get this result right there and modify it if needed. The Freeplane mindmapping way.|
-|![FP Icon 005.png](../raw/v0.1.0/resources/icons/FP%20Icon%20005.png)|The 'no entry' icon indicates that the node and all its desendants must be totally ignored by the Markdown Document node. They are invisible when building the markdown document.<br>This way you can add extra information that you don't need to be shown in the document.|
-|![FP Icon 006.png](../raw/v0.1.0/resources/icons/FP%20Icon%20006.png)|The 'see-no-evil monkey' icon indicates that the content of the node must be ignored by the Markdown Document node, but only this node, not its descendants. They stay visible for the Markdown Document node when building the markdown document.<br>This may help when you want to create some groups in the nodes tree, but you don't want that this affects the document structure.|
+|![FP Icon 004.png](../raw/main/resources/icons/FP%20Icon%20004.png)|This 'leaf' icon indicates that the node must be treaten as a leaf node by the Markdown Document node. That means that its children won't be considered: they are invisible for the logic when building the markdown document.<br>This way you can add extra information in any branch that is useful to you but won't be shown in the document.<br>You can have a node that use a formula to get some result from its descendants and show only this result, but have the posibility to have the information you used to get this result right there and modify it if needed. The Freeplane mindmapping way.|
+|![FP Icon 005.png](../raw/main/resources/icons/FP%20Icon%20005.png)|The 'no entry' icon indicates that the node and all its desendants must be totally ignored by the Markdown Document node. They are invisible when building the markdown document.<br>This way you can add extra information that you don't need to be shown in the document.|
+|![FP Icon 006.png](../raw/main/resources/icons/FP%20Icon%20006.png)|The 'see-no-evil monkey' icon indicates that the content of the node must be ignored by the Markdown Document node, but only this node, not its descendants. They stay visible for the Markdown Document node when building the markdown document.<br>This may help when you want to create some groups in the nodes tree, but you don't want that this affects the document structure.|
 
 ### 4.2. Attributes
 
 The **"Markdown Document.md" node** has the following attributes that can be used to get different results when building the markdown document in the node's note.
 
-![markdownDocument example 003.png](../raw/v0.1.0/resources/Examples/markdownDocument%20example%20003.png)
+![markdownDocument example 003.png](../raw/main/resources/Examples/markdownDocument%20example%20003.png)
 
 It is good to know that if you have a markdown document inside another one, the logic uses the attributes values from the parent.
 

@@ -14,29 +14,29 @@ It translates a mindmap branch structure into a markdown list structure
 
 -----
 
-![FP Icon 007.png](../raw/v0.1.0/resources/icons/FP%20Icon%20007.png) - list items inside this node are going to be numbered
+![FP Icon 007.png](../raw/main/resources/icons/FP%20Icon%20007.png) - list items inside this node are going to be numbered
 
-![FP Icon 008.png](../raw/v0.1.0/resources/icons/FP%20Icon%20008.png) - list items inside this node are going to be bulleted
+![FP Icon 008.png](../raw/main/resources/icons/FP%20Icon%20008.png) - list items inside this node are going to be bulleted
 
-## 2. Example
+## 2. List example
 
 -----
 
-![MDHnodes-Lists.gif](../raw/v0.1.0/resources/Examples/MDHnodes-Lists.gif)
+![MDHnodes-Lists.gif](../raw/main/resources/Examples/MDHnodes-Lists.gif)
 
 ## 3. Numbered list - example 1
 
 -----
 
-![MDHnodes-numberedList.gif](../raw/v0.1.0/resources/Examples/MDHnodes-numberedList.gif)
+![MDHnodes-numberedList.gif](../raw/main/resources/Examples/MDHnodes-numberedList.gif)
 
 ## 4. Numbered list - example 2
 
 -----
 
-![MDHnodes-numberedList2.gif](../raw/v0.1.0/resources/Examples/MDHnodes-numberedList2.gif)
+![MDHnodes-numberedList2.gif](../raw/main/resources/Examples/MDHnodes-numberedList2.gif)
 
-The resulting document can be seen here: [MD-ex01_03.md](../raw/v0.1.0/tests%20-%20examples/MD-ex01_03.md)
+The resulting document can be seen here: [MD-ex01_03.md](../raw/main/tests%20-%20examples/MD-ex01_03.md)
 
 -----
 

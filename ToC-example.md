@@ -18,13 +18,13 @@ Creates an automatic Table of Contents of the document
       * Indicates if the headers in the table must be indented or not.
       * Boolean
 
-## 1. Example
+## 1. ToC example
 
 -----
 
-![MDHnodes-TOC.gif](../raw/v0.1.0/resources/Examples/MDHnodes-TOC.gif)
+![MDHnodes-TOC.gif](../raw/main/resources/Examples/MDHnodes-TOC.gif)
 
-The resulting document can be seen here: [MD-ex01_03.md](../raw/v0.1.0/tests%20-%20examples/MD-ex01_03.md)
+The resulting document can be seen here: [MD-ex01_03.md](../raw/main/tests%20-%20examples/MD-ex01_03.md)
 
 -----
 

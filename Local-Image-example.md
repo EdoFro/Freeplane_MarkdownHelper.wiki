@@ -14,9 +14,9 @@ Translates a link to a local file from its child node and brings the image into 
 
 -----
 
-![MDHnodes-LinkToImage.gif](../raw/v0.1.0/resources/Examples/MDHnodes-LinkToImage.gif)
+![MDHnodes-LinkToImage.gif](../raw/main/resources/Examples/MDHnodes-LinkToImage.gif)
 
-The resulting document can be seen here: [MD-ex01_03.md](../raw/v0.1.0/tests%20-%20examples/MD-ex01_03.md)
+The resulting document can be seen here: [MD-ex01_03.md](../raw/main/tests%20-%20examples/MD-ex01_03.md)
 
 -----
 

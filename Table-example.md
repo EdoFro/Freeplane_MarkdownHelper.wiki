@@ -14,17 +14,17 @@ It translates a mindmap branch structure into a markdown table structure
 
 -----
 
-![FP Icon 009.png](../raw/v0.1.0/resources/icons/FP%20Icon%20009.png) - Align column centered
+![FP Icon 009.png](../raw/main/resources/icons/FP%20Icon%20009.png) - Align column centered
 
-![FP Icon 010.png](../raw/v0.1.0/resources/icons/FP%20Icon%20010.png) - Align column to the right
+![FP Icon 010.png](../raw/main/resources/icons/FP%20Icon%20010.png) - Align column to the right
 
-## 2. Example
+## 2. Table example
 
 -----
 
-![MDHnodes-Table.gif](../raw/v0.1.0/resources/Examples/MDHnodes-Table.gif)
+![MDHnodes-Table.gif](../raw/main/resources/Examples/MDHnodes-Table.gif)
 
-The resulting document can be seen here: [MD-ex01_03.md](../raw/v0.1.0/tests%20-%20examples/MD-ex01_03.md)
+The resulting document can be seen here: [MD-ex01_03.md](../raw/main/tests%20-%20examples/MD-ex01_03.md)
 
 -----
 

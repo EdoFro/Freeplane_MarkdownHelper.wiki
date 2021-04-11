@@ -14,9 +14,9 @@ Translates the web link from its child node and brings the image into the markdo
 
 -----
 
-![MDHnodes-WebImage.gif](../raw/v0.1.0/resources/Examples/MDHnodes-WebImage.gif)
+![MDHnodes-WebImage.gif](../raw/main/resources/Examples/MDHnodes-WebImage.gif)
 
-The resulting document can be seen here: [MD-ex01_03.md](../raw/v0.1.0/tests%20-%20examples/MD-ex01_03.md)
+The resulting document can be seen here: [MD-ex01_03.md](../raw/main/tests%20-%20examples/MD-ex01_03.md)
 
 -----
 

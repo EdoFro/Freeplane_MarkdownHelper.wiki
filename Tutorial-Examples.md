@@ -2,7 +2,7 @@
 
 -----
 
-[<<< Extras panel](Extras-panel) - [Markdown document >>>](Markdown-document)
+[<<< Wiki Nodes panel](Wiki-Nodes-panel) - [Markdown document >>>](Markdown-document)
 
 In this section you can see different examples of the features of the AddOn, their logic, parameters and use cases.
 
@@ -60,10 +60,11 @@ Pages in this section:
   * [Comment example](Comment-example)
 * [Extras](Extras)
 * [URI management](URI-management)
+* [wiki panel](wiki-panel)
 
 ----
 
 -----
 
-[<<< Extras panel](Extras-panel) - [Markdown document >>>](Markdown-document)
+[<<< Wiki Nodes panel](Wiki-Nodes-panel) - [Markdown document >>>](Markdown-document)
 

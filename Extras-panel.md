@@ -2,11 +2,11 @@
 
 -----
 
-[<<< MDH Nodes panel](MDH-Nodes-panel) - [Tutorial Examples >>>](Tutorial-Examples)
+[<<< MDH Nodes panel](MDH-Nodes-panel) - [Wiki Nodes panel >>>](Wiki-Nodes-panel)
 
  
 
-The downmost part of the dialog contains some extra functions that enhance the AddOns functionalities.
+The third part of the dialog contains some extra functions that enhance the AddOns functionalities.
 
 |Button|Works on|Explanation|
 |----|----|----|
@@ -15,7 +15,10 @@ The downmost part of the dialog contains some extra functions that enhance the A
 |![FP Icon 016.png](../raw/main/resources/icons/FP%20Icon%20016.png)|a Markdown document node|It saves the note in the node as a Markdown document file in the drive|
 |![FP Icon 017.png](../raw/main/resources/icons/FP%20Icon%20017.png)|a MarkdownDocument node or a node in its path to root|Adds an attribute to the selected node where the user can specify a common base folder path so it can calculate realtive paths between folders|
 |![FP Icon 019.png](../raw/main/resources/icons/FP%20Icon%20019.png)|any MDH node|It displays help information about the desired MDH node type<br>(Not implemented yet)|
-|![FP Icon 020.png](../raw/main/resources/icons/FP%20Icon%20020.png)|web link<br>web Image<br>link to local file<br>local image|Adds a node that can be linked to another node that has an actual link to a file, image or webpage<br>It 'does' nothing, just helps to mantain a visible organization of the map|
+|![FP Icon 021.png](../raw/main/resources/icons/FP%20Icon%20021.png)|Selection in Note panel|Exports the selected text in the note panel to a childnode.<br>It's made to be used when defining a textBlock.|
+|![FP Icon 020.png](../raw/main/resources/icons/FP%20Icon%20020.png)|web link<br>web Image<br>link to local file<br>local image<br>linkToWikipage|Adds a node that can be linked to another node that has an actual link to a file, image or webpage<br>It 'does' nothing, just helps to mantain a visible organization of the map|
+|![FP Icon 023.png](../raw/main/resources/icons/FP%20Icon%20023.png)||Shows/hides the panel with  the **Wiki nodes** buttons in the dialog|
+|![FP Icon 022.png](../raw/main/resources/icons/FP%20Icon%20022.png)|Markdown document.md<br>ToC|Adds missing attributes to MDH nodes.<br>This button is intended for updating nodes made with previous versions of the add on|
 
 -----
 
@@ -23,5 +26,5 @@ More information and examples in the [Extras](Extras) page
 
 -----
 
-[<<< MDH Nodes panel](MDH-Nodes-panel) - [Tutorial Examples >>>](Tutorial-Examples)
+[<<< MDH Nodes panel](MDH-Nodes-panel) - [Wiki Nodes panel >>>](Wiki-Nodes-panel)
 

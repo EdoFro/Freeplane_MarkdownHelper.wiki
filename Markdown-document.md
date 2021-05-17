@@ -96,11 +96,16 @@ It is good to know that if you have a markdown document inside another one, the 
 |Modifier|Posible<br>values|Explanation|
 |----|----|----|
 |headersToUnderline|0, 1, 2, 3, ...|This Attribute indicates if the builder must add an extra line under the headers. The value indicates how many header's levels must be underlined. 0 indicates no underlining.|
+|lineOverHeader|true, false|If 'true' the extra line goes over the Headers, not under them|
 |hideFolded|true, false|This attribute indicates if nodes that are folded must be ignored by the Markdown document builder or not.<br>This works the same way as adding the 'no entry' icon to those nodes.|
 |headerNumbering|true, false|This attribute indicates if the headers must be numbered or not|
 |topHeadersNumbered|true, false|This attribute indicates if the top header level must be included in the headers numbering or not.|
 |topHeaderStartingNumber|0, 1, 2, 3, ...|This attribute indicates the starting number for the headers numbering.<br>This can be useful if you have separate documents for each chapter of a bigger book, for example.|
 |fileLinksRelative|true, false|This attribute indicates if the ***links MDH nodes'** must translate the URIs as relative or absolute ones.<br>This is helpful to view the images or link the files if working in your own computer, but be able to export it to web location or other computer and continue working.|
+|ignoreHeaderDetails|true, false|Indicates if the Markdown document should ignore the details text from headers. If 'true' you can use them to add your own notes that won't appear in the markdown document|
+|ignoreHeaderNotes|true, false|Indicates if the Markdown document should ignore the text in the Notes from header nodes. If 'true' you can use them to add your own notes that won't appear in the markdown document|
+|ignoreLeafDetails|true, false|Indicates if the Markdown document should ignore the details text from leaf nodes. If 'true' you can use them to add your own notes in the deatils that won't appear in the markdown document|
+|ignoreHeaderImageObjects|true, false|Indicates if the Markdown document should ignore the images embeded in header nodes. If 'true' they won't appear in the markdown document directly. You should use the 'local image' node for the image to be included in the document then.|
 
 -----
 

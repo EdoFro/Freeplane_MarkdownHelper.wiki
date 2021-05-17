@@ -31,6 +31,7 @@ Pages in this section:
   * [Icons panel](Icons-panel)
   * [MDH Nodes panel](MDH-Nodes-panel)
   * [Extras panel](Extras-panel)
+  * [Wiki Nodes panel](Wiki-Nodes-panel)
 
 -----
 

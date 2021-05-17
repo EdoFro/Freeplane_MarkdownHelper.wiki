@@ -2,19 +2,19 @@
 
 -----
 
-[<<< Extras](Extras) - - >>>
+[<<< Extras](Extras) - [wiki panel >>>](wiki-panel)
 
  
 
-# Work on progress
+# Work in progress
 
 -----
 
-casos especiales Local
+TODO: casos especiales Local
 
-diferentes posibilidades de parametros de Link to Local FIle e ImageFile
+TODO: diferentes posibilidades de parametros de Link to Local FIle e ImageFile
 
 -----
 
-[<<< Extras](Extras) - - >>>
+[<<< Extras](Extras) - [wiki panel >>>](wiki-panel)
 

@@ -26,19 +26,29 @@ Modifiers are icons or attributes that change the logic the Markdown Document no
 
       * [1. headersToUnderline](#1-headersToUnderline)
 
-      * [2. hideFolded](#2-hideFolded)
+      * [2. lineOverHeader](#2-lineOverHeader)
 
-      * [3. Headers numbering](#3-Headers-numbering)
+      * [3. hideFolded](#3-hideFolded)
 
-         * [3.1. headerNumbering](#31-headerNumbering)
+      * [4. Headers numbering](#4-Headers-numbering)
 
-         * [3.2. topHeadersNumbered](#32-topHeadersNumbered)
+         * [4.1. headerNumbering](#41-headerNumbering)
 
-         * [3.3. topHeaderStartingNumber](#33-topHeaderStartingNumber)
+         * [4.2. topHeadersNumbered](#42-topHeadersNumbered)
 
-         * [3.4. example](#34-example)
+         * [4.3. topHeaderStartingNumber](#43-topHeaderStartingNumber)
 
-      * [4. fileLinksRelative](#4-fileLinksRelative)
+         * [4.4. example](#44-example)
+
+      * [5. fileLinksRelative](#5-fileLinksRelative)
+
+      * [6. ignoreHeaderDetails](#6-ignoreHeaderDetails)
+
+      * [7. ignoreHeaderNotes](#7-ignoreHeaderNotes)
+
+      * [8. ignoreLeafDetails](#8-ignoreLeafDetails)
+
+      * [9. ignoreHeaderImageObjects](#9-ignoreHeaderImageObjects)
 
 -----
 
@@ -102,7 +112,15 @@ This Attribute indicates if the builder must add an extra line under the headers
 
 ![MDDoc 05.gif](../raw/main/resources/Examples/MDDoc%2005.gif)
 
-## 2. hideFolded
+## 2. lineOverHeader
+
+-----
+
+If 'true' the extra line goes over the Headers, not under them
+
+- [ ] TODO: add example
+
+## 3. hideFolded
 
 -----
 
@@ -111,33 +129,67 @@ This works the same way as adding the 'no entry' icon to those nodes.
 
 ![MDDoc 06.gif](../raw/main/resources/Examples/MDDoc%2006.gif)
 
-## 3. Headers numbering
+## 4. Headers numbering
 
 -----
 
-### 3.1. headerNumbering
+### 4.1. headerNumbering
 
 This attribute indicates if the headers must be numbered or not
 
-### 3.2. topHeadersNumbered
+### 4.2. topHeadersNumbered
 
 This attribute indicates if the top header level must be included in the headers numbering or not.
 
-### 3.3. topHeaderStartingNumber
+### 4.3. topHeaderStartingNumber
 
 This attribute indicates the starting number for the headers numbering.
 This can be useful if you have separate documents for each chapter of a bigger book, for example.
 
-### 3.4. example
+### 4.4. example
 
 ![MDDoc 07.gif](../raw/main/resources/Examples/MDDoc%2007.gif)
 
-## 4. fileLinksRelative
+## 5. fileLinksRelative
 
 -----
 
 This attribute indicates if the ***links MDH nodes'** must translate the URIs as relative or absolute ones.
 This is helpful to view the images or link the files if working in your own computer, but be able to export it to web location or other computer and continue working.
+
+- [ ] TODO: add example
+
+## 6. ignoreHeaderDetails
+
+-----
+
+Indicates if the Markdown document should ignore the details text from headers. If 'true' you can use them to add your own notes that won't appear in the markdown document
+
+- [ ] TODO: add example
+
+## 7. ignoreHeaderNotes
+
+-----
+
+Indicates if the Markdown document should ignore the text in the Notes from header nodes. If 'true' you can use them to add your own notes that won't appear in the markdown document
+
+- [ ] TODO: add example
+
+## 8. ignoreLeafDetails
+
+-----
+
+Indicates if the Markdown document should ignore the details text from leaf nodes. If 'true' you can use them to add your own notes in the deatils that won't appear in the markdown document
+
+- [ ] TODO: add example
+
+## 9. ignoreHeaderImageObjects
+
+-----
+
+Indicates if the Markdown document should ignore the images embeded in header nodes. If 'true' they won't appear in the markdown document directly. You should use the 'local image' node for the image to be included in the document then.
+
+- [ ] TODO: add example
 
 -----
 

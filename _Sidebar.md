@@ -8,6 +8,7 @@
     * [Icons panel](Icons-panel)
     * [MDH Nodes panel](MDH-Nodes-panel)
     * [Extras panel](Extras-panel)
+    * [Wiki Nodes panel](Wiki-Nodes-panel)
 * [Tutorial Examples](Tutorial-Examples)
   * [Markdown document](Markdown-document)
     * [Markdown document modifiers examples](Markdown-document-modifiers-examples)
@@ -27,6 +28,7 @@
     * [Comment example](Comment-example)
   * [Extras](Extras)
   * [URI management](URI-management)
+  * [wiki panel](wiki-panel)
 
 ### Other useful links
 

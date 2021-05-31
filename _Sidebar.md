@@ -1,3 +1,7 @@
+ ![MarkdownHelper100x63.png](file:/C:/Users/Edo/Documents/GitHub/Freeplane_MarkdownHelper/MarkdownHelper/images/MarkdownHelper100x63.png) <b><font size="6"> ·MarkdownHelper</font></b>
+
+----
+
 ### Pages in this wiki
 
 * [Home](Home)
@@ -47,4 +51,6 @@
       * [adam-p/markdown-here Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
       * [markdownguide.org Markdown Cheat Sheet](https://www.markdownguide.org/cheat-sheet/)
       * [markdownguide.org Basic Syntax](https://www.markdownguide.org/basic-syntax/)
+   * Github Wiki
+      * [Github docs: Building communities - Using wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
 

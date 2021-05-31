@@ -1,4 +1,4 @@
- ![MarkdownHelper100x63.png](file:/C:/Users/Edo/Documents/GitHub/Freeplane_MarkdownHelper/MarkdownHelper/images/MarkdownHelper100x63.png) <b><font size="6"> ·MarkdownHelper</font></b>
+ ![MarkdownHelper100x63.png](../raw/main/MarkdownHelper/images/MarkdownHelper100x63.png) <b><font size="6"> ·MarkdownHelper</font></b>
 
 ----
 

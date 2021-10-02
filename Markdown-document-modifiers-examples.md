@@ -118,7 +118,7 @@ This Attribute indicates if the builder must add an extra line under the headers
 
 If 'true' the extra line goes over the Headers, not under them
 
-- [ ] TODO: add example
+![lineOverHeader.gif](../raw/main/resources/Examples/lineOverHeader.gif)
 
 ## 3. hideFolded
 
@@ -157,7 +157,15 @@ This can be useful if you have separate documents for each chapter of a bigger b
 This attribute indicates if the ***links MDH nodes'** must translate the URIs as relative or absolute ones.
 This is helpful to view the images or link the files if working in your own computer, but be able to export it to web location or other computer and continue working.
 
-- [ ] TODO: add example
+= edofro.MarkDownHelper.MDH.plainTaskList(node)
+
+!
+
+----
+
+--- No file found!! ---
+
+----
 
 ## 6. ignoreHeaderDetails
 
@@ -165,7 +173,10 @@ This is helpful to view the images or link the files if working in your own comp
 
 Indicates if the Markdown document should ignore the details text from headers. If 'true' you can use them to add your own notes that won't appear in the markdown document
 
-- [ ] TODO: add example
+* Ignoring the headers details
+   * ![ignoreHeaderDetails 001.png](../raw/main/resources/Examples/ignoreHeaderDetails%20001.png)
+* Including the headers details
+   * ![ignoreHeaderDetails 002.png](../raw/main/resources/Examples/ignoreHeaderDetails%20002.png)
 
 ## 7. ignoreHeaderNotes
 
@@ -173,7 +184,10 @@ Indicates if the Markdown document should ignore the details text from headers. 
 
 Indicates if the Markdown document should ignore the text in the Notes from header nodes. If 'true' you can use them to add your own notes that won't appear in the markdown document
 
-- [ ] TODO: add example
+* Ignoring the headers notes
+   * ![ignoreHeaderNotes 001.png](../raw/main/resources/Examples/ignoreHeaderNotes%20001.png)
+* Including the headers notes
+   * ![ignoreHeaderNotes 002.png](../raw/main/resources/Examples/ignoreHeaderNotes%20002.png)
 
 ## 8. ignoreLeafDetails
 
@@ -181,7 +195,10 @@ Indicates if the Markdown document should ignore the text in the Notes from head
 
 Indicates if the Markdown document should ignore the details text from leaf nodes. If 'true' you can use them to add your own notes in the deatils that won't appear in the markdown document
 
-- [ ] TODO: add example
+* Ignoring the leafs details
+   * ![ignoreLeafDetails 002.png](../raw/main/resources/Examples/ignoreLeafDetails%20002.png)
+* Including the leafs details
+   * ![ignoreLeafDetails 001.png](../raw/main/resources/Examples/ignoreLeafDetails%20001.png)
 
 ## 9. ignoreHeaderImageObjects
 
@@ -189,7 +206,10 @@ Indicates if the Markdown document should ignore the details text from leaf node
 
 Indicates if the Markdown document should ignore the images embeded in header nodes. If 'true' they won't appear in the markdown document directly. You should use the 'local image' node for the image to be included in the document then.
 
-- [ ] TODO: add example
+* Ignore header images
+   * ![ignoreHeaderImageObjects true.png](../raw/main/resources/Examples/ignoreHeaderImageObjects%20true.png)
+* Include header images
+   * ![ignoreHeaderImageObjects false.png](../raw/main/resources/Examples/ignoreHeaderImageObjects%20false.png)
 
 -----
 

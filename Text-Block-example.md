@@ -18,7 +18,18 @@ It builds a text block combining text with images and links
 
 The resulting document can be seen here: [MD-ex01_03.md](../raw/main/tests%20-%20examples/MD-ex01_03.md)
 
-TODO: Agregar parrafo y link a botón que extrae parámetros
+# Using dialog button to add textBlock parameters
+
+-----
+
+## 1. Example
+
+-----
+
+In the following animation you can see how you can use the dialog **button**
+to **transform the selected text** in the note into a **textBlock parameter**
+
+![textBlockParameterExample.gif](../raw/main/resources/Examples/textBlockParameterExample.gif)
 
 -----
 

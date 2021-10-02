@@ -1,4 +1,4 @@
-![MarkdownHelper100x63.png](../raw/main/MarkdownHelper/images/MarkdownHelper100x63.png)
+![MarkdownHelper-icon-text.png](../raw/main/MarkdownHelper/images/MarkdownHelper-icon-text.png)
 
 ### Pages in this wiki
 
